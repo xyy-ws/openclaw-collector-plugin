@@ -1,0 +1,17 @@
+{
+  "name": "@our/our-collector-openclaw",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OpenClaw plugin: exports execution events to unified observability schema",
+  "main": "index.js",
+  "openclaw": {
+    "plugins": {
+      "entries": {
+        "our-collector": {
+          "source": "index.js",
+          "enabled": true
+        }
+      }
+    }
+  }
+}

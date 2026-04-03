@@ -1,0 +1,13 @@
+{
+  "id": "our-collector-plugin",
+  "name": "Our Collector",
+  "description": "Export OpenClaw execution events to unified observability schema for custom dashboard",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "enabled": { "type": "boolean" },
+      "eventsPath": { "type": "string" }
+    }
+  }
+}
